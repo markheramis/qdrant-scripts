@@ -1,0 +1,24 @@
+{
+  "name": "qdrant-scripts",
+  "version": "1.0.0",
+  "description": "Collection of Node.js scripts for querying and managing the Qdrant vector database",
+  "main": "qdrant-tags-collection.js",
+  "scripts": {
+    "tags": "node qdrant-tags-collection.js",
+    "tags:json": "node qdrant-tags-collection.js --json",
+    "documents": "node qdrant-documents.js",
+    "documents:json": "node qdrant-documents.js --json",
+    "query": "node qdrant-query.js"
+  },
+  "keywords": [
+    "qdrant",
+    "vector-database",
+    "rag"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.9.0",
+    "dotenv": "^17.2.3"
+  }
+}
